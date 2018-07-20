@@ -2,6 +2,7 @@ Modifiers can be applied in the Anvil by placing the tool in the first slot and 
 
 ### Auto-Smelt:
 Chance to smelt ores when mining
+
 ### Self-Repair:
 Chance to repair tool when breaking blocks
 ### Silk-Touch:
