@@ -3,6 +3,9 @@ Modifiers can be applied in the Anvil by placing the tool in the first slot and 
 ### Auto-Smelt:
 Chance to smelt ores when mining
 Modifier-Item: Blazerod surrounded with 8 Furnaces in Crafting-grid
+### Beheading:
+Chance to drop the Head of the Mob (only works with Skeleton, Wither-Skeleton, Zombie, Zombie-Villager, Creeper)
+Modifier-Item: Bookshelf needs to be right-clicked with Wither-Skeleton-Skull (this costs XP)
 ### Self-Repair:
 Chance to repair tool when breaking blocks
 Modifier-Item: Bookshelf needs to be right-clicked with Mossy Cobblestone (this costs XP)
