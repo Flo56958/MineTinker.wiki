@@ -15,7 +15,7 @@ Modifier-Item: Bookshelf needs to be right-clicked with Rotten Flesh (this costs
 ### Ender (Bow):
 Teleports you to Arrow-Landing-location or swaps you with the hit entity (when sneaking)
 
-Modifier-Item: Bookshelf needs to be right-clicked with Eye of Ender (this costs XP)
+Modifier-Item: Eye of Ender surrounded with Enderpearls in the crafting grid
 ### Shulking (Bow/Sword):
 Applies Levitation to the hit entity
 
