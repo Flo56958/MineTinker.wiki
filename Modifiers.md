@@ -20,6 +20,10 @@ Modifier-Item: Eye of Ender surrounded with Enderpearls in the crafting grid
 Applies Levitation to the hit entity
 
 Modifier-Item: Chorus-Fruit between shulker-shells in the crafting grid
+### Glowing (Bow/Sword):
+Applies Glowing to the hit entity
+
+Modifier-Item: Eye of Ender surrounded with Glowstone dust in the crafting grid
 ### Infinity (Bow):
 Applies the vanilla enchantment Infinity
 
