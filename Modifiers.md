@@ -68,3 +68,5 @@ Modifier-Item: 9 Quartz-Blocks in Crafting-grid
 Chance to drop XP when mining blocks
 
 Modifier-Item: XP-Bottle
+
+![](https://www.spigotmc.org/attachments/plugin-minetinker-jpg.363235/)
