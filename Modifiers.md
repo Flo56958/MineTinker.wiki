@@ -28,6 +28,10 @@ Modifier-Item: Eye of Ender surrounded with Glowstone dust in the crafting grid
 Applies the vanilla enchantment Infinity
 
 Modifier-Item: Bookshelf needs to be right-clicked with Arrow (this costs XP)
+### Sweeping (Sword):
+Applies the vanilla enchantment Sweeping Edge
+
+Modifier-Item: Bookshelf needs to be right-clicked with Iron ingot (this costs XP)
 ### Self-Repair (Axe/Bow/Pickaxe/Shovel/Sword):
 Chance to repair tool when breaking blocks
 
