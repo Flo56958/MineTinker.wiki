@@ -1,3 +1,5 @@
+# This Page is outdated! Use the discord: [http://discord.gg/ZEVNKhN](http://discord.gg/ZEVNKhN)
+
 Modifiers can be applied in the Anvil by placing the tool in the first slot and the Modifier in the second.
 
 ### Auto-Smelt (Axe/Pickaxe/Shovel):
