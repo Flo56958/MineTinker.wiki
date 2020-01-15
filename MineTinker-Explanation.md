@@ -1,4 +1,4 @@
-# This Page is outdated! Use the discord: [http://discord.gg/ZEVNKhN](http://discord.gg/ZEVNKhN)
+### If you need any kind of help please use the Discord link provided on the [Home page]
 
 Modifiers can be applied in the Anvil by placing the tool in the first slot and the Modifier in the second.
 
