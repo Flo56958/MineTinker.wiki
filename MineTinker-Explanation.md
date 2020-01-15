@@ -1,4 +1,4 @@
-# If you need any kind of use Discord on the [Home page](https://github.com/Flo56958/MineTinker/wiki/Home-page)
+# If you need any kind of help use the Discord on the [Home page](https://github.com/Flo56958/MineTinker/wiki/Home-page)
 
 Modifiers can be applied in the Anvil by placing the tool in the first slot and the Modifier in the second.
 
