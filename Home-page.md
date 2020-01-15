@@ -2,7 +2,7 @@
 
 Welcome to the MineTinker wiki Page ! This plugin is maintained by Flo56958.
 
-MineTinker is a plugin inspired by the well-known Tinker's Construct Mod !
+MineTinker is a plugin inspired by the well known Tinker's Construct Mod !
 
 Useful Info : 
 
