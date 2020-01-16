@@ -9,7 +9,7 @@ Useful Info :
 + [Discord Link](http://discord.gg/ZEVNKhN)
 + [Plugin Spigot Page](https://www.spigotmc.org/resources/minetinker-40-modifiers-tools-and-armor.58940/)
 + [Add a translation/language](https://www.transifex.com/flo56958/minetinker/dashboard/)
-+ [Donate to Flo - Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DJFN8SLP3VU2Q&source=url)
++ [Tip the Dev - Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DJFN8SLP3VU2Q&source=url)
 
 This wiki is written by Zigoouzag.
 
